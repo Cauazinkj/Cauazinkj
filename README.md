@@ -45,5 +45,7 @@ Cadastre receitas com ingredientes e passo a passo, avalie as dos outros e veja 
 
 ## 📫 Contato
 
+Entre em contato para conversarmos melhor. 👋
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cauazin)
 [![E-mail](https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:contato.cauazin@outlook.com)
