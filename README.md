@@ -1,13 +1,15 @@
 # Olá, sou o Cauã 👋
 
-**Desenvolvedor Backend** com Java e Python. Construo APIs REST com testes, migrations e documentação de decisões.
+Desenvolvedor Backend · Python e FastAPI, Java e Spring Boot, Php e Laravel
+📍 Brasília 🎓 Ciência da Computação
+
 Atualmente: Possuo experiência em desenvolvimento de vários projetos e estágios.
 Buscando: Vaga para desenvolvedor Júnior.
 
 ## 🛠️ Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,redis,docker,git&perline=8" alt="Python, FastAPI, Java, Spring, Php, Laravel, PostgreSQL, Redis, Docker, Git" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,java,spring,postgres,redis,docker,git&perline=8" alt="Python, FastAPI, Php, Laravel, Java, Spring, PostgreSQL, Redis, Docker, Git" />
 </p>
 
 **Também uso:** SQLAlchemy e Alembic · Flyway e Maven · Next.js, React, TypeScript e Tailwind
